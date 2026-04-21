@@ -120,7 +120,7 @@ export default function LoginPage() {
           { durationMs: 5000 }
         );
       } else {
-        toastSuccess("Welcome to PSBUniverse. You have signed in successfully.", "Sign In Success");
+        toastSuccess("Welcome to PSBUniverse. You have successfully signed in.", "Sign In Success");
       }
 
       seedUserAccessQueryData(queryClient, payload);
